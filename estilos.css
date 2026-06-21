@@ -1,0 +1,164 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5d8cc;
+}
+
+
+header{
+    background-color: hotpink;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#titulo{
+    margin: 0;
+    font-size: 40px;
+}
+
+
+nav{
+    margin-top: 15px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background-color: white;
+    color: hotpink;
+    border-radius: 5px;
+}
+
+
+.portada{
+    text-align: center;
+    padding: 30px;
+}
+
+.portada img{
+    width: 300px;
+    max-width: 90%;
+    border-radius: 15px;
+}
+
+
+h2{
+    text-align: center;
+    color: #003366;
+}
+
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.producto{
+    width: 320px;
+    background-color:cornsilk;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.producto b{
+    color:blue;
+}
+
+
+.producto:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+.producto img{
+    width: 220px;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    margin:auto;
+    ;
+}
+
+.producto h3{
+    text-align: center;
+    color: #003366;
+}
+
+.producto p{
+    line-height: 1.5;
+    text-align: justify;
+}
+
+
+.info{
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+
+.promo{
+    background-color: pink;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+
+.contacto{
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+}
+
+input,
+textarea{
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    background-color: hotpink;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: deeppink;
+}
+
+
+
+footer{
+    background-color: hotpink;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
